@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altered Media Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Altered Media Detection</a>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <!-- Text Detection -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h2>Text-Based Detection</h2>
+            </div>
+            <div class="card-body">
+                <form id="text-form">
+                    <div class="mb-3">
+                        <textarea class="form-control" id="text-input" rows="6" placeholder="Paste text here to analyze..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Detect</button>
+                </form>
+                <div id="text-result" class="mt-3 result-box"></div>
+            </div>
+        </div>
+
+        <!-- Image Detection -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h2>Image-Based Detection</h2>
+            </div>
+            <div class="card-body">
+                <form id="image-form">
+                    <div class="mb-3">
+                        <input class="form-control" type="file" id="image-input" accept="image/*">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Detect</button>
+                </form>
+                <div id="image-result" class="mt-3 result-box"></div>
+            </div>
+        </div>
+
+        <!-- Video Detection -->
+        <div class="card">
+            <div class="card-header">
+                <h2>Video-Based Detection</h2>
+            </div>
+            <div class="card-body">
+                <form id="video-form">
+                    <div class="mb-3">
+                        <input class="form-control" type="file" id="video-input" accept="video/*">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Detect</button>
+                </form>
+                <div id="video-result" class="mt-3 result-box"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

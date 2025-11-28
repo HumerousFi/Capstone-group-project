@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+Jinja2
+torch
+transformers
+Pillow
+opencv-python
+accelerate
